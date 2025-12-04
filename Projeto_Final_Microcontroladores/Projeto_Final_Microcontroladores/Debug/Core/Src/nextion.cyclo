@@ -1,0 +1,10 @@
+../Core/Src/nextion.c:38:6:nextion_init	1
+../Core/Src/nextion.c:50:6:nex_send_cmd	1
+../Core/Src/nextion.c:60:6:nextion_get_active_page	1
+../Core/Src/nextion.c:66:6:HAL_UARTEx_RxEventCallback	3
+../Core/Src/nextion.c:81:6:nextion_parse_command	15
+../Core/Src/nextion.c:150:6:nextion_set_page	1
+../Core/Src/nextion.c:157:6:nextion_set_component_value	1
+../Core/Src/nextion.c:164:6:nextion_set_component_color	1
+../Core/Src/nextion.c:171:6:nextion_set_component_text	1
+../Core/Src/nextion.c:179:6:nextion_move_component	1

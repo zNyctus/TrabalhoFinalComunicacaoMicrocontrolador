@@ -1,0 +1,18 @@
+Projeto de sexta
+
+
+
+Código aquecedor:
+	ON:  40
+	OFF: 41
+	VALOR AQUECEDOR:  42
+
+Código fan: 
+	ON:  50
+	OFF: 51
+	VALOR FAN: 52
+
+
+Código execução manual:
+	ON:  60 01
+	OFF: 60 00
